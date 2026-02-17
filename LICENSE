@@ -1,0 +1,11 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+This Python package is a port of TVAL3, which is distributed under the GNU
+General Public License in the original MATLAB release.
+
+To keep this standalone package consistent with the original licensing terms,
+this project is distributed under GPL-3.0-or-later.
+
+Full license text:
+https://www.gnu.org/licenses/gpl-3.0.txt

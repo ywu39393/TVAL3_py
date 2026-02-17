@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tval3-python-port"
+version = "0.1.0"
+description = "Python reconstruction of MATLAB TVAL3 (v1.0)."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+demo = ["matplotlib>=3.7", "scipy>=1.10", "Pillow>=10.0"]
+
+[tool.setuptools.packages.find]
+include = ["tval3*"]
